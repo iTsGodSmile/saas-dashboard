@@ -19,7 +19,7 @@ import Header from '@/components/layout/Header.vue'
 import DashboardView from '@/views/DashboardView.vue'
 
 // Initialize theme management
-const { isDark } = useTheme()
+useTheme()
 
 const handleSearch = (query: string): void => {
   console.log('Search query:', query)
