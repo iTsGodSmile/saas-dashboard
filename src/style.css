@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Status badge styles */
+.status-paid {
+  background-color: #00bfa51a;
+  color: #00bfa5;
+}
+
+.dark .status-paid {
+  background-color: #00bfa533;
+  color: #00D9B5;
+}
+
+.status-pending {
+  background-color: #ff9f431a;
+  color: #ff9f43;
+}
+
+.dark .status-pending {
+  background-color: #ff9f4333;
+  color: #FFB366;
+}
+
+.status-failed {
+  background-color: #f443361a;
+  color: #f44336;
+}
+
+.dark .status-failed {
+  background-color: #f4433633;
+  color: #FF6B6B;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: background-color, border-color, color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+/* Skeleton loader animation */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Enhanced skeleton with shimmer effect */
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 231, 235, 0) 0%,
+    rgba(229, 231, 235, 0.8) 50%,
+    rgba(229, 231, 235, 0) 100%
+  );
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+.dark .skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(55, 65, 81, 0) 0%,
+    rgba(55, 65, 81, 0.8) 50%,
+    rgba(55, 65, 81, 0) 100%
+  );
+  background-size: 1000px 100%;
+}
