@@ -2,7 +2,7 @@
 
 A **modern SaaS analytics dashboard** built with **Vue.js**, **TailwindCSS**, and **Chart.js** — featuring real-time API integrations, elegant dark theme, and smooth responsive UI.
 
-🔗 **Live Demo:** [https://saas-dashboard-dujl2n58z-vatspras-projects.vercel.app/](https://saas-dashboard-dujl2n58z-vatspras-projects.vercel.app/)
+🔗 **Live Demo:** [https://saas-dashboard-gray.vercel.app/)
 
 ---
 
